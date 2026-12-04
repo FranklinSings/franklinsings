@@ -332,3 +332,13 @@ a {
 .site-footer p {
   margin: 0.25rem 0;
 }
+
+.site-footer a {
+  color: #fff;
+  text-decoration: underline;
+}
+
+.site-footer a:hover,
+.site-footer a:focus {
+  color: var(--color-accent);
+}
